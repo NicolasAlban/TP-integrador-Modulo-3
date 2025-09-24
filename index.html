@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <h2>Generador de Presupuestos 2025</h2>
+
+  <label><b>Cliente:</b> 
+    <input type="text" id="cliente" placeholder="Nombre y Apellido">
+  </label>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>Cantidad</th>
+        <th>Producto</th>
+        <th>Precio Unitario</th>
+        <th>Precio</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-productos">
+      <!-- Filas dinámicas -->
+    </tbody>
+  </table>
+
+  <div class="totales">
+    <p>Subtotal: $<span id="subtotal">0.00</span></p>
+    <p>IVA (21%): $<span id="iva">0.00</span></p>
+    <p><b>Total: $<span id="total">0.00</span></b></p>
+    <p>Ahora 12 (12 cuotas sin interés): $<span id="ahora12">0.00</span> por cuota</p>
+    <p>Ahora 18 (18 cuotas con 75% interés): $<span id="ahora18">0.00</span> por cuota</p>
+  </div>
+
+  <button onclick="calcularTotal()">Calcular Total</button>
+  <button onclick="imprimir()">Imprimir Presupuesto</button>
+  <button onclick="exportarPDF()">Exportar a PDF</button>
+
+  <!-- Librería para exportar PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
